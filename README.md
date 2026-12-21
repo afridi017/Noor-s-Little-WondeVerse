@@ -4,6 +4,8 @@
 
 An immersive, cinematic, interactive digital art experience — a personal gift made with care for Noor, designed by Ishaq. Built as a fully static, single-page React application: no backend, no accounts, no tracking, no API keys.
 
+**Live:** https://noor-s-little-wonderverse.vercel.app/
+
 ## Design concept
 
 "Surreal digital art meets premium editorial design." A dark midnight-plum universe where visitors step through eight scenes: a cinematic opening with a floating glass sculpture, an editorial introduction, an interactive color laboratory with four transformable moods, a six-piece interactive art gallery, a pocket-full-of-sunshine generator, an art playground of light and motion, a warm personal note, and one last little surprise.
